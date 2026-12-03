@@ -12,7 +12,6 @@ export interface DevLogEntry {
   attachment?: { href: string; label: string };
   image?: { src: string; alt: string; caption?: string };
   video?: { src: string; poster?: string; alt: string; caption?: string };
-  essay?: 'debate';
 }
 
 export const entries: DevLogEntry[] = [
@@ -436,7 +435,6 @@ I do not yet know how to check step 4, and I plan to check it through simplified
       href: '/docs/AI_Research_Debate_Essay.pdf',
       label: 'To Accelerate or to Restrain (PDF)',
     },
-    essay: 'debate',
     aiSummary: [
       'Installed the pi-multiagent extension and used it to run two subagents as opposing debaters.',
       'Agent one argued for continued acceleration of AI research; agent two argued for slowing or halting it.',
@@ -444,7 +442,7 @@ I do not yet know how to check step 4, and I plan to check it through simplified
       'Had the parent agent read both transcripts and synthesize them into a single 5 to 6 page essay.',
       'The essay covers five claims per side, the exchange, three cruxes and the common ground.',
       'Noted in the essay that the empirical examples the debaters cited were not independently re-verified.',
-      'Saved the essay as a .md and a PDF and published both on this page.',
+      'Saved the essay as a PDF on the Documents page.',
     ],
     personalNotes: `I installed the multi-agent extension and tasked two subagents to be pinned against each other in a "debate" style argument.  One agent argued for the continued acceleration of AI while the other argued for slowing or halting all research.  I had the parent agent take their arguments and produce this 5-6 page essay.`,
   },

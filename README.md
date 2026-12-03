@@ -48,7 +48,7 @@ src/
   pages/              One file per page
   components/         Header, Footer, Figure
   layouts/            BaseLayout
-  essays/             Debate essay (Markdown, shown in the dev log)
+  essays/             Debate essay source (Markdown; the PDF is on the Documents page)
   lib/paths.ts        resolvePath() for the GitHub Pages base path
   styles/globals.css  Tailwind base and shared classes
 public/
