@@ -14,7 +14,7 @@ this repo holds the website and the figures it shows.
 | Page | File | Content |
 |---|---|---|
 | Home | `src/pages/index.astro` | Summary, progress cards, latest sessions |
-| Project | `src/pages/project.astro` | The project story with figures 1–10 |
+| Project | `src/pages/project.astro` | The project story, from build order to robot design |
 | Dev Log | `src/pages/dev-log.astro` | Renders `src/data/dev-log.ts` |
 | Documents | `src/pages/documents.astro` | Every report, walkthrough, essay and reference |
 | How it is built | `src/pages/how-it-is-built.astro` | Each project repo and what it shares |

@@ -11,7 +11,7 @@ const milestones = [
   { step: '03', title: 'Sized a reaction wheel', text: 'Three BCT RW4-HT wheels hold the attitude within 0.01°, with 13.1 min of robot motion.', href: '/project#wheel' },
   { step: '04', title: 'Mirrored two robots', text: 'In step, two mirror-image robots cancel yaw and pitch. One roll wheel is left.', href: '/project#two-robot' },
   { step: '05', title: 'Updated robot and tile values', text: 'A parts-based sheet cut the robot from 85 to 35.5 kg. The roll and pitch wheel needs grew about 3.5 times.', href: '/project#parameters' },
-  { step: '06', title: 'Built a literature toolkit', text: 'A side project: Zotero plus a checked workbook of 235 papers and quote-checked paper cards.', href: '/project#literature' },
+  { step: '06', title: 'Designed the robot in CAD', text: 'A 49-tile robot in Fusion 360, moved by the physics simulation in a Blender render.', href: '/project#robot-design' },
 ];
 ---
 
@@ -22,9 +22,13 @@ const milestones = [
         <p class="eyebrow">MIT 16.S893 · AI Agents for Engineering Research</p>
         <h1 class="mt-3">Robotic assembly in space, without tumbling the structure</h1>
         <p class="mt-5 text-lg text-slate-600">
-          I simulate how the ORLO* robots build a 10×10 grid of tiles in free space. I measure how far
-          each build order turns the structure, and I size the reaction wheels that hold it still. AI
-          agents write and run much of the code, and I check the results.
+          Robots build a 10×10 grid of tiles in free space. First I chose the build order and sized the
+          reaction wheels that keep the structure still. Then I designed the robot that carries and
+          places the 160 mm tiles.
+        </p>
+        <p class="mt-3 text-slate-600">
+          I made the robot in Fusion 360. An AI agent joined the CAD to the physics simulation and
+          rendered the build in Blender.
         </p>
         <div class="mt-8 flex flex-wrap gap-3">
           <a href={resolvePath('/project')} class="btn-primary">Read the project</a>
@@ -36,14 +40,18 @@ const milestones = [
       <figure class="m-0">
         <div class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
           <video
-            src={resolvePath('/show/zig/media/square-paths.mp4')}
-            poster={resolvePath('/show/zig/media/square-paths-poster.jpg')}
-            aria-label="Animation of three build orders for the 10x10 tile square."
+            src={resolvePath('/show/zig/media/blender-two-robot-sync-early.mp4')}
+            poster={resolvePath('/show/zig/media/blender-two-robot-sync-early-poster.jpg')}
+            aria-label="Blender render of two mirrored robots placing 160 mm tiles to build a 10 by 10 grid."
             class="block h-auto w-full"
-            autoplay muted loop playsinline preload="metadata"
+            autoplay muted loop playsinline controls preload="metadata"
           ></video>
         </div>
-        <figcaption class="mt-2 text-sm text-slate-500">Three build orders for the same 10×10 square.</figcaption>
+        <figcaption class="mt-2 text-sm text-slate-500">
+          Two mirrored robots build the grid from 160 mm tiles. The CAD parts move as the physics
+          simulation says. A red <span class="font-mono">OVERLAP</span> label marks where the robots still collide.
+          <a href={resolvePath('/project#robot-design')}>More →</a>
+        </figcaption>
       </figure>
     </div>
   </section>
@@ -59,6 +67,9 @@ const milestones = [
         </a>
       ))}
     </div>
+    <p class="mt-4 text-sm text-slate-500">
+      Side project: a <a href={resolvePath('/project#literature')}>literature review toolkit</a> with 235 checked papers.
+    </p>
   </section>
 
   <section class="container-page pt-16">
