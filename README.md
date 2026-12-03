@@ -4,6 +4,9 @@ Project site for **MIT 16.S893: AI Agents for Engineering Research**.
 
 **Live site:** https://16s893-ai-for-engineering-research.github.io/michaelkuhl10/
 
+**Final presentation:** [slides as one web page](https://16s893-ai-for-engineering-research.github.io/michaelkuhl10/show/zig/walkthroughs/final-presentation.html)
+(arrow keys or click to move, N for speaker notes, F for full screen).
+
 The site follows the ORLO* in-space assembly project: robot strategy, build
 order (outward spiral), reaction wheel sizing, and a literature review toolkit
 built on the side. The simulation code lives in a separate repo (ORLO-Zig);
@@ -55,7 +58,8 @@ public/
   walkthroughs/       Standalone HTML walkthrough pages
   images/             About-page photos
 pod-clinic/           Class pod clinic briefing; GitHub issue 2 links these files
-research/             Proposal source text, reference papers, PID figure reproduction
+research/             Proposal source text and the PID figure reproduction script and result.
+                      Reference papers (research/references/) and crops of their figures stay local, not in git.
 .pi/skills/           dev-log-entry skill (adds entries to src/data/dev-log.ts)
 ```
 

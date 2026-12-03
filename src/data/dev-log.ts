@@ -17,6 +17,24 @@ export interface DevLogEntry {
 
 export const entries: DevLogEntry[] = [
   {
+    date: '2026-12-03',
+    title: 'Gave the final talk: how I set up AI agents to do work I could trust',
+    image: {
+      src: '/show/zig/media/blender-1m-tiles.jpg',
+      alt: 'Blender render of two mirrored robots building a grid of 1 m tiles in orbit, 54 of 100 tiles placed.',
+      caption: 'The last slide of the talk: two robots build a 10 × 10 grid of 1 m tiles, Fusion CAD driven by the physics model.',
+    },
+    aiSummary: [
+      'Gave the 19-slide final talk in four parts: one robot, literature, robot teams, CAD to render.',
+      'Counted the cost from the session logs: $382 of API credits for both ORLO repos.',
+      'The median cost of one prompt fell from $0.91 in September to $0.19 in November.',
+      'Showed the robot overlap that every test missed and the clearance check that found it.',
+      'Made the deck one web page with its videos and speaker notes, linked from Documents.',
+    ],
+    personalNotes: `My two points for the class were: connect your tools to the agent, and write throwaway code first. Connected tools joined my physics, CAD and video into one flow, so a grainy plot from September became a render I can use to check designs. A quick, simple model of my first plan, one robot that stored tiles and docked to reload, showed how complex that plan was and that there were better options.`,
+    attachment: { href: '/show/zig/walkthroughs/final-presentation.html', label: 'Open the slides' },
+  },
+  {
     date: '2026-11-24',
     title: 'Rendered the two-robot early-sync build in Blender from the CAD meshes (ZO-38)',
     video: {
@@ -32,7 +50,7 @@ export const entries: DevLogEntry[] = [
       'The robot envelopes overlap in two windows, worst -103.8 mm.',
       'Made a 720p copy for this site: 4.0 MB, down from the 60 MB 1080p render.',
     ],
-    personalNotes: `Add your own notes for this session here.`,
+    personalNotes: `When the real CAD robots went into Blender, I saw them hit each other in a turn, even though the plan passed every physics test. None of my tests knew the shape of the robot, so the agent wrote a clearance check with the real outline from Fusion, and it found an overlap of up to 103.8 mm. The tests checked what I asked, and the render showed me what I forgot to ask.`,
   },
   {
     date: '2026-11-09',
