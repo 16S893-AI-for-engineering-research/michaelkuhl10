@@ -19,6 +19,18 @@
       "updated": "2026-11-03"
     },
     {
+      "id": "final-presentation",
+      "kind": "walkthrough",
+      "file": "walkthroughs/final-presentation.html",
+      "title": "Final presentation: building in orbit with AI agents",
+      "caption": "The 19-slide final talk as a web page, with the videos and speaker notes. Use the arrow keys or click to move; press N for notes and F for full screen.",
+      "alt": "Slide deck: how I set up AI agents to do work I could trust on the Orbital Locker assembly project",
+      "section": "ai",
+      "order": 0,
+      "url": "/show/zig/walkthroughs/final-presentation.html",
+      "updated": "2026-12-03"
+    },
+    {
       "id": "cad-pipeline",
       "kind": "figure",
       "file": "media/cad-pipeline.png",

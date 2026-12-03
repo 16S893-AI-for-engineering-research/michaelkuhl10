@@ -7,6 +7,7 @@
 // Figures: ORLO-Zig deliverables/ai_acceleration/make_diagrams.py (svg-figs skill).
 import BaseLayout from '@layouts/BaseLayout.astro';
 import ShowFigure from '@components/ShowFigure.astro';
+import { resolvePath } from '@lib/paths';
 
 const work = [
   { name: 'First CAD-to-render pipeline', note: 'export, physics merge, Blender scene, render', ai: 3.8, est: 80 },
@@ -53,6 +54,9 @@ const theirs = [
         (the Fusion MCP) edits the model, keeps the gear and joint relationships, exports the parts,
         merges them with the physics simulation and builds the Blender render. In four days we went
         from a CAD model to three rendered builds and one new crawler design.
+      </p>
+      <p class="mt-4">
+        <a class="btn-secondary" href={resolvePath('/show/zig/walkthroughs/final-presentation.html')} target="_blank" rel="noopener">See the final presentation ↗</a>
       </p>
       <div class="mt-8 grid max-w-3xl grid-cols-2 gap-6 sm:grid-cols-4">
         <div><p class="stat m-0">≈{totAi} h</p><p class="m-0 text-sm text-slate-500">of agent sessions, 20–23 Nov</p></div>
